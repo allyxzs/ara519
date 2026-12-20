@@ -83,6 +83,18 @@ public/assets/       logo ARA 519
 public/previews/     capturas do projeto
 ```
 
+## Testes
+
+Testes do interpretador local de comandos (destrancar sempre exige confirmação, cenas, ambiguidade sem ação e formas verbais em português):
+
+```bash
+npm test
+```
+
+## Licença
+
+MIT. Consulte [`LICENSE`](LICENSE).
+
 ## Segurança por padrão
 
 - Comando não reconhecido não produz ação.
